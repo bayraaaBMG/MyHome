@@ -14,4 +14,4 @@ Run `python -m http.server 8000` in this directory and open http://localhost:800
 ## Sources
 - Three.js MIT: https://github.com/mrdoob/three.js (version 0.170.0, jsDelivr).
 - OpenPlan3D MIT: https://github.com/laanlabs/openPlan3D (project interchange format).
-- Kenney CC0 model packs (https://kenney.nl/assets), browser GLB mirror: https://github.com/Hidencod/tge-assets. Local models: sofa, chair, coffee table, television stand, television. Other Kenney models use their verified catalog paths. User-provided house/interior concept reference images are included; do not relicense them as CC0.
+- Kenney CC0 model packs (https://kenney.nl/assets), browser GLB mirror: https://github.com/Hidencod/tge-assets. Local models: sofa, chair, coffee table, television stand, television. Other Kenney models use their verified catalog paths. User reference images are omitted from this public repository until their publication is authorized.

@@ -1,0 +1,5981 @@
+{
+  "id": "naran-residence-concept-v2",
+  "name": "НАРАН RESIDENCE — V2 (1,206 м²)",
+  "description": "Үнэгүй OpenPlan3D-д зориулсан концепц: 2 давхар үндсэн хаус, гарааш, спорт заал. Талбай нь ханын тэнхлэгээр тооцсон жишиг; 25/15 см хана, 3.3/3 м өндөр, 6.5 м спорт заал төсөөлөв. Мастерын хувцас/ванн, хүүхдийн хувцас зөвхөн унтлагын өрөөнөөс нэвтэрнэ. Бодит ажлын зураг биш.",
+  "activeFloorId": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "name": "I давхар",
+      "level": 0,
+      "elevation": 0,
+      "slabThickness": 20,
+      "walls": [
+        {
+          "id": "w-1-1",
+          "start": {
+            "x": 0,
+            "y": 1400
+          },
+          "end": {
+            "x": 1200,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-2",
+          "start": {
+            "x": 1200,
+            "y": 700
+          },
+          "end": {
+            "x": 1200,
+            "y": 1400
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-3",
+          "start": {
+            "x": 0,
+            "y": 700
+          },
+          "end": {
+            "x": 1200,
+            "y": 700
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-4",
+          "start": {
+            "x": 0,
+            "y": 700
+          },
+          "end": {
+            "x": 0,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-5",
+          "start": {
+            "x": 1200,
+            "y": 1400
+          },
+          "end": {
+            "x": 1400,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-6",
+          "start": {
+            "x": 1400,
+            "y": 0
+          },
+          "end": {
+            "x": 1400,
+            "y": 600
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-7",
+          "start": {
+            "x": 1400,
+            "y": 600
+          },
+          "end": {
+            "x": 1400,
+            "y": 800
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-8",
+          "start": {
+            "x": 1400,
+            "y": 800
+          },
+          "end": {
+            "x": 1400,
+            "y": 1400
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-9",
+          "start": {
+            "x": 750,
+            "y": 0
+          },
+          "end": {
+            "x": 1400,
+            "y": 0
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-10",
+          "start": {
+            "x": 750,
+            "y": 0
+          },
+          "end": {
+            "x": 750,
+            "y": 100
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-11",
+          "start": {
+            "x": 750,
+            "y": 100
+          },
+          "end": {
+            "x": 1200,
+            "y": 100
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-12",
+          "start": {
+            "x": 1200,
+            "y": 100
+          },
+          "end": {
+            "x": 1200,
+            "y": 550
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-13",
+          "start": {
+            "x": 0,
+            "y": 550
+          },
+          "end": {
+            "x": 750,
+            "y": 550
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-14",
+          "start": {
+            "x": 750,
+            "y": 550
+          },
+          "end": {
+            "x": 1200,
+            "y": 550
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-15",
+          "start": {
+            "x": 0,
+            "y": 550
+          },
+          "end": {
+            "x": 0,
+            "y": 700
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-16",
+          "start": {
+            "x": 750,
+            "y": 100
+          },
+          "end": {
+            "x": 750,
+            "y": 550
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-17",
+          "start": {
+            "x": 0,
+            "y": 0
+          },
+          "end": {
+            "x": 750,
+            "y": 0
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-18",
+          "start": {
+            "x": 0,
+            "y": 0
+          },
+          "end": {
+            "x": 0,
+            "y": 550
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-19",
+          "start": {
+            "x": 1400,
+            "y": 0
+          },
+          "end": {
+            "x": 2600,
+            "y": 0
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-20",
+          "start": {
+            "x": 2600,
+            "y": 0
+          },
+          "end": {
+            "x": 2600,
+            "y": 600
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-21",
+          "start": {
+            "x": 1400,
+            "y": 600
+          },
+          "end": {
+            "x": 2600,
+            "y": 600
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-22",
+          "start": {
+            "x": 2600,
+            "y": 0
+          },
+          "end": {
+            "x": 3400,
+            "y": 0
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-23",
+          "start": {
+            "x": 3400,
+            "y": 0
+          },
+          "end": {
+            "x": 3400,
+            "y": 600
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-24",
+          "start": {
+            "x": 2600,
+            "y": 600
+          },
+          "end": {
+            "x": 3400,
+            "y": 600
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-25",
+          "start": {
+            "x": 3400,
+            "y": 600
+          },
+          "end": {
+            "x": 3400,
+            "y": 800
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-26",
+          "start": {
+            "x": 1400,
+            "y": 800
+          },
+          "end": {
+            "x": 2100,
+            "y": 800
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-27",
+          "start": {
+            "x": 2100,
+            "y": 800
+          },
+          "end": {
+            "x": 2700,
+            "y": 800
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-28",
+          "start": {
+            "x": 2700,
+            "y": 800
+          },
+          "end": {
+            "x": 2900,
+            "y": 800
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-29",
+          "start": {
+            "x": 2900,
+            "y": 800
+          },
+          "end": {
+            "x": 3100,
+            "y": 800
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-30",
+          "start": {
+            "x": 3100,
+            "y": 800
+          },
+          "end": {
+            "x": 3400,
+            "y": 800
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-31",
+          "start": {
+            "x": 2100,
+            "y": 800
+          },
+          "end": {
+            "x": 2100,
+            "y": 1400
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-32",
+          "start": {
+            "x": 1400,
+            "y": 1400
+          },
+          "end": {
+            "x": 2100,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-33",
+          "start": {
+            "x": 2700,
+            "y": 800
+          },
+          "end": {
+            "x": 2700,
+            "y": 1100
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-34",
+          "start": {
+            "x": 2700,
+            "y": 1100
+          },
+          "end": {
+            "x": 2700,
+            "y": 1400
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-35",
+          "start": {
+            "x": 2100,
+            "y": 1400
+          },
+          "end": {
+            "x": 2700,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-36",
+          "start": {
+            "x": 2900,
+            "y": 800
+          },
+          "end": {
+            "x": 2900,
+            "y": 1100
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-37",
+          "start": {
+            "x": 2700,
+            "y": 1100
+          },
+          "end": {
+            "x": 2900,
+            "y": 1100
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-38",
+          "start": {
+            "x": 2900,
+            "y": 1100
+          },
+          "end": {
+            "x": 2900,
+            "y": 1400
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-39",
+          "start": {
+            "x": 2700,
+            "y": 1400
+          },
+          "end": {
+            "x": 2900,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-40",
+          "start": {
+            "x": 3100,
+            "y": 800
+          },
+          "end": {
+            "x": 3100,
+            "y": 1400
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-41",
+          "start": {
+            "x": 2900,
+            "y": 1400
+          },
+          "end": {
+            "x": 3100,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-42",
+          "start": {
+            "x": 3400,
+            "y": 800
+          },
+          "end": {
+            "x": 3400,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-43",
+          "start": {
+            "x": 3100,
+            "y": 1400
+          },
+          "end": {
+            "x": 3400,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-44",
+          "start": {
+            "x": 3400,
+            "y": 600
+          },
+          "end": {
+            "x": 3900,
+            "y": 600
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-45",
+          "start": {
+            "x": 3900,
+            "y": 600
+          },
+          "end": {
+            "x": 3900,
+            "y": 800
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-46",
+          "start": {
+            "x": 3400,
+            "y": 800
+          },
+          "end": {
+            "x": 3900,
+            "y": 800
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-47",
+          "start": {
+            "x": 3900,
+            "y": 0
+          },
+          "end": {
+            "x": 4100,
+            "y": 0
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-48",
+          "start": {
+            "x": 4100,
+            "y": 0
+          },
+          "end": {
+            "x": 4100,
+            "y": 1500
+          },
+          "thickness": 15,
+          "height": 650,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-49",
+          "start": {
+            "x": 3900,
+            "y": 1500
+          },
+          "end": {
+            "x": 4100,
+            "y": 1500
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-50",
+          "start": {
+            "x": 3900,
+            "y": 0
+          },
+          "end": {
+            "x": 3900,
+            "y": 600
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-51",
+          "start": {
+            "x": 3900,
+            "y": 800
+          },
+          "end": {
+            "x": 3900,
+            "y": 1500
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-52",
+          "start": {
+            "x": 4100,
+            "y": 0
+          },
+          "end": {
+            "x": 6100,
+            "y": 0
+          },
+          "thickness": 25,
+          "height": 650,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-53",
+          "start": {
+            "x": 6100,
+            "y": 0
+          },
+          "end": {
+            "x": 6100,
+            "y": 1500
+          },
+          "thickness": 25,
+          "height": 650,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-54",
+          "start": {
+            "x": 4100,
+            "y": 1500
+          },
+          "end": {
+            "x": 4500,
+            "y": 1500
+          },
+          "thickness": 15,
+          "height": 650,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-55",
+          "start": {
+            "x": 4500,
+            "y": 1500
+          },
+          "end": {
+            "x": 4800,
+            "y": 1500
+          },
+          "thickness": 15,
+          "height": 650,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-56",
+          "start": {
+            "x": 4800,
+            "y": 1500
+          },
+          "end": {
+            "x": 5100,
+            "y": 1500
+          },
+          "thickness": 15,
+          "height": 650,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-57",
+          "start": {
+            "x": 5100,
+            "y": 1500
+          },
+          "end": {
+            "x": 5500,
+            "y": 1500
+          },
+          "thickness": 15,
+          "height": 650,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-58",
+          "start": {
+            "x": 5500,
+            "y": 1500
+          },
+          "end": {
+            "x": 5700,
+            "y": 1500
+          },
+          "thickness": 15,
+          "height": 650,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-59",
+          "start": {
+            "x": 5700,
+            "y": 1500
+          },
+          "end": {
+            "x": 6000,
+            "y": 1500
+          },
+          "thickness": 15,
+          "height": 650,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-60",
+          "start": {
+            "x": 6000,
+            "y": 1500
+          },
+          "end": {
+            "x": 6100,
+            "y": 1500
+          },
+          "thickness": 15,
+          "height": 650,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-61",
+          "start": {
+            "x": 4500,
+            "y": 1500
+          },
+          "end": {
+            "x": 4500,
+            "y": 2000
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-62",
+          "start": {
+            "x": 3900,
+            "y": 2000
+          },
+          "end": {
+            "x": 4500,
+            "y": 2000
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-63",
+          "start": {
+            "x": 3900,
+            "y": 1500
+          },
+          "end": {
+            "x": 3900,
+            "y": 2000
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-64",
+          "start": {
+            "x": 4800,
+            "y": 1500
+          },
+          "end": {
+            "x": 4800,
+            "y": 2000
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-65",
+          "start": {
+            "x": 4500,
+            "y": 2000
+          },
+          "end": {
+            "x": 4800,
+            "y": 2000
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-66",
+          "start": {
+            "x": 5100,
+            "y": 1500
+          },
+          "end": {
+            "x": 5100,
+            "y": 2000
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-67",
+          "start": {
+            "x": 4800,
+            "y": 2000
+          },
+          "end": {
+            "x": 5100,
+            "y": 2000
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-68",
+          "start": {
+            "x": 5500,
+            "y": 1500
+          },
+          "end": {
+            "x": 5500,
+            "y": 1700
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-69",
+          "start": {
+            "x": 5500,
+            "y": 1700
+          },
+          "end": {
+            "x": 5500,
+            "y": 2000
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-70",
+          "start": {
+            "x": 5100,
+            "y": 2000
+          },
+          "end": {
+            "x": 5500,
+            "y": 2000
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-71",
+          "start": {
+            "x": 5700,
+            "y": 1500
+          },
+          "end": {
+            "x": 5700,
+            "y": 1700
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-72",
+          "start": {
+            "x": 5500,
+            "y": 1700
+          },
+          "end": {
+            "x": 5700,
+            "y": 1700
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-73",
+          "start": {
+            "x": 6000,
+            "y": 1500
+          },
+          "end": {
+            "x": 6000,
+            "y": 1700
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-74",
+          "start": {
+            "x": 5700,
+            "y": 1700
+          },
+          "end": {
+            "x": 6000,
+            "y": 1700
+          },
+          "thickness": 15,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-75",
+          "start": {
+            "x": 6100,
+            "y": 1500
+          },
+          "end": {
+            "x": 6100,
+            "y": 2000
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-1-76",
+          "start": {
+            "x": 5500,
+            "y": 2000
+          },
+          "end": {
+            "x": 6100,
+            "y": 2000
+          },
+          "thickness": 25,
+          "height": 330,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        }
+      ],
+      "doors": [
+        {
+          "id": "d-1-1",
+          "wallId": "w-1-3",
+          "position": 0.4166666666666667,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-1-2",
+          "wallId": "w-1-13",
+          "position": 0.5333333333333333,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-1-3",
+          "wallId": "w-1-12",
+          "position": 0.4444444444444444,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-1-4",
+          "wallId": "w-1-7",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-1-5",
+          "wallId": "w-1-21",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-1-6",
+          "wallId": "w-1-24",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-1-7",
+          "wallId": "w-1-26",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-1-8",
+          "wallId": "w-1-27",
+          "position": 0.5,
+          "width": 120,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-1-9",
+          "wallId": "w-1-33",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-1-10",
+          "wallId": "w-1-34",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-1-11",
+          "wallId": "w-1-29",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-1-12",
+          "wallId": "w-1-30",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-1-13",
+          "wallId": "w-1-25",
+          "position": 0.5,
+          "width": 120,
+          "height": 215,
+          "type": "opening",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-1-14",
+          "wallId": "w-1-45",
+          "position": 0.5,
+          "width": 120,
+          "height": 215,
+          "type": "opening",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-1-15",
+          "wallId": "w-1-48",
+          "position": 0.4666666666666667,
+          "width": 120,
+          "height": 215,
+          "type": "opening",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-1-16",
+          "wallId": "w-1-54",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-1-17",
+          "wallId": "w-1-55",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-1-18",
+          "wallId": "w-1-56",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-1-19",
+          "wallId": "w-1-57",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-1-20",
+          "wallId": "w-1-58",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-1-21",
+          "wallId": "w-1-59",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-1-22",
+          "wallId": "w-1-60",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-1-23",
+          "wallId": "w-1-35",
+          "position": 0.5,
+          "width": 120,
+          "height": 215,
+          "type": "double",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-1-24",
+          "wallId": "w-1-1",
+          "position": 0.25,
+          "width": 500,
+          "height": 240,
+          "type": "garage",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-1-25",
+          "wallId": "w-1-1",
+          "position": 0.75,
+          "width": 500,
+          "height": 240,
+          "type": "garage",
+          "swingDirection": "left",
+          "flipSide": true
+        }
+      ],
+      "windows": [
+        {
+          "id": "win-1-1",
+          "wallId": "w-1-19",
+          "position": 0.125,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-2",
+          "wallId": "w-1-19",
+          "position": 0.375,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-3",
+          "wallId": "w-1-19",
+          "position": 0.625,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-4",
+          "wallId": "w-1-19",
+          "position": 0.875,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-5",
+          "wallId": "w-1-22",
+          "position": 0.25,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-6",
+          "wallId": "w-1-22",
+          "position": 0.75,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-7",
+          "wallId": "w-1-23",
+          "position": 0.25,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-8",
+          "wallId": "w-1-23",
+          "position": 0.75,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-9",
+          "wallId": "w-1-32",
+          "position": 0.25,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-10",
+          "wallId": "w-1-32",
+          "position": 0.75,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-11",
+          "wallId": "w-1-44",
+          "position": 0.5,
+          "width": 250,
+          "height": 245,
+          "sillHeight": 30,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-12",
+          "wallId": "w-1-46",
+          "position": 0.5,
+          "width": 250,
+          "height": 245,
+          "sillHeight": 30,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-13",
+          "wallId": "w-1-52",
+          "position": 0.08333333333333333,
+          "width": 250,
+          "height": 450,
+          "sillHeight": 60,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-14",
+          "wallId": "w-1-52",
+          "position": 0.25,
+          "width": 250,
+          "height": 450,
+          "sillHeight": 60,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-15",
+          "wallId": "w-1-52",
+          "position": 0.4166666666666667,
+          "width": 250,
+          "height": 450,
+          "sillHeight": 60,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-16",
+          "wallId": "w-1-52",
+          "position": 0.5833333333333334,
+          "width": 250,
+          "height": 450,
+          "sillHeight": 60,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-17",
+          "wallId": "w-1-52",
+          "position": 0.75,
+          "width": 250,
+          "height": 450,
+          "sillHeight": 60,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-18",
+          "wallId": "w-1-52",
+          "position": 0.9166666666666666,
+          "width": 250,
+          "height": 450,
+          "sillHeight": 60,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-19",
+          "wallId": "w-1-53",
+          "position": 0.1,
+          "width": 250,
+          "height": 450,
+          "sillHeight": 60,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-20",
+          "wallId": "w-1-53",
+          "position": 0.3,
+          "width": 250,
+          "height": 450,
+          "sillHeight": 60,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-21",
+          "wallId": "w-1-53",
+          "position": 0.5,
+          "width": 250,
+          "height": 450,
+          "sillHeight": 60,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-22",
+          "wallId": "w-1-53",
+          "position": 0.7,
+          "width": 250,
+          "height": 450,
+          "sillHeight": 60,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-23",
+          "wallId": "w-1-53",
+          "position": 0.9,
+          "width": 250,
+          "height": 450,
+          "sillHeight": 60,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-24",
+          "wallId": "w-1-62",
+          "position": 0.25,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-25",
+          "wallId": "w-1-62",
+          "position": 0.75,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-26",
+          "wallId": "w-1-63",
+          "position": 0.5,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-27",
+          "wallId": "w-1-75",
+          "position": 0.5,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-28",
+          "wallId": "w-1-76",
+          "position": 0.25,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-1-29",
+          "wallId": "w-1-76",
+          "position": 0.75,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        }
+      ],
+      "rooms": [
+        {
+          "id": "r-garage",
+          "name": "4 машины дулаан гарааш",
+          "walls": [
+            "w-1-1",
+            "w-1-2",
+            "w-1-3",
+            "w-1-4"
+          ],
+          "area": 84,
+          "floorTexture": "concrete",
+          "color": "#dce3e6",
+          "roomType": "garage",
+          "details": {
+            "roomType": "garage",
+            "note": "4 машины жишиг зогсоол, үндсэн хаустай дотроос холбогдоно."
+          }
+        },
+        {
+          "id": "r-winghall",
+          "name": "Гараашны дотор хонгил",
+          "walls": [
+            "w-1-5",
+            "w-1-6",
+            "w-1-7",
+            "w-1-8",
+            "w-1-9",
+            "w-1-10",
+            "w-1-11",
+            "w-1-12",
+            "w-1-13",
+            "w-1-14",
+            "w-1-15",
+            "w-1-3",
+            "w-1-2"
+          ],
+          "area": 50.5,
+          "floorTexture": "light-oak",
+          "color": "#e9e6dc",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "hallway",
+            "note": "Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-cinema",
+          "name": "Хувийн кино театр",
+          "walls": [
+            "w-1-13",
+            "w-1-10",
+            "w-1-16",
+            "w-1-17",
+            "w-1-18"
+          ],
+          "area": 41.25,
+          "floorTexture": "carpet-gray",
+          "color": "#dce3e6",
+          "roomType": "utility",
+          "details": {
+            "note": "8 хүний кино театр, тусгаарласан дуу чимээ."
+          }
+        },
+        {
+          "id": "r-tech",
+          "name": "Цахилгаан, автоматжуулалт",
+          "walls": [
+            "w-1-14",
+            "w-1-12",
+            "w-1-11",
+            "w-1-16"
+          ],
+          "area": 20.25,
+          "floorTexture": "concrete",
+          "color": "#dce3e6",
+          "roomType": "utility",
+          "details": {
+            "note": "Нарны систем, батарей, инвертер, төвийн шугам, халаалтын удирдлага."
+          }
+        },
+        {
+          "id": "r-living",
+          "name": "Том зочны өрөө",
+          "walls": [
+            "w-1-19",
+            "w-1-20",
+            "w-1-21",
+            "w-1-6"
+          ],
+          "area": 72,
+          "floorTexture": "light-oak",
+          "color": "#dce9df",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "livingRoom",
+            "note": "Гэр бүлийн том зочны өрөө; цэцэрлэгийн талд том цонхтой."
+          }
+        },
+        {
+          "id": "r-kitchen",
+          "name": "Гал тогоо, хооллох хэсэг",
+          "walls": [
+            "w-1-22",
+            "w-1-23",
+            "w-1-24",
+            "w-1-20"
+          ],
+          "area": 48,
+          "floorTexture": "light-oak",
+          "color": "#dce9df",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "kitchen",
+            "note": "Арал, хүнсний ажлын тавцан, гэр бүлийн хооллох хэсэг."
+          }
+        },
+        {
+          "id": "r-hall1",
+          "name": "Үндсэн холбох хонгил",
+          "walls": [
+            "w-1-21",
+            "w-1-24",
+            "w-1-25",
+            "w-1-26",
+            "w-1-27",
+            "w-1-28",
+            "w-1-29",
+            "w-1-30",
+            "w-1-7"
+          ],
+          "area": 40,
+          "floorTexture": "light-oak",
+          "color": "#e9e6dc",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "hallway",
+            "note": "Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-game",
+          "name": "Тоглоомын өрөө",
+          "walls": [
+            "w-1-26",
+            "w-1-31",
+            "w-1-32",
+            "w-1-8"
+          ],
+          "area": 42,
+          "floorTexture": "light-oak",
+          "color": "#dce9df",
+          "roomType": "indoor",
+          "details": {
+            "note": "Бильярд, компьютер, консол, жолооны симулятор."
+          }
+        },
+        {
+          "id": "r-entry",
+          "name": "Үүдний танхим",
+          "walls": [
+            "w-1-27",
+            "w-1-33",
+            "w-1-34",
+            "w-1-35",
+            "w-1-31"
+          ],
+          "area": 36,
+          "floorTexture": "light-oak",
+          "color": "#e9e6dc",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "entryway",
+            "note": "Гаднаас орох гол орц."
+          }
+        },
+        {
+          "id": "r-guestwc",
+          "name": "Зочны нийтийн ариун цэврийн өрөө",
+          "walls": [
+            "w-1-28",
+            "w-1-36",
+            "w-1-37",
+            "w-1-33"
+          ],
+          "area": 6,
+          "floorTexture": "ceramic-gray",
+          "color": "#dce3e6",
+          "roomType": "utility",
+          "details": {
+            "roomType": "bathroom",
+            "note": "Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-coat",
+          "name": "Өлгүүр, үүдний хадгалалт",
+          "walls": [
+            "w-1-37",
+            "w-1-38",
+            "w-1-39",
+            "w-1-34"
+          ],
+          "area": 6,
+          "floorTexture": "light-oak",
+          "color": "#dce9df",
+          "roomType": "indoor",
+          "details": {
+            "note": "Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-stair1",
+          "name": "Шатны хэсэг",
+          "walls": [
+            "w-1-29",
+            "w-1-40",
+            "w-1-41",
+            "w-1-36",
+            "w-1-38"
+          ],
+          "area": 12,
+          "floorTexture": "light-oak",
+          "color": "#e9e6dc",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "hallway",
+            "note": "Хоёрдугаар давхарт хүрэх шатны жишиг зай."
+          }
+        },
+        {
+          "id": "r-storage",
+          "name": "Агуулахын өрөө",
+          "walls": [
+            "w-1-30",
+            "w-1-42",
+            "w-1-43",
+            "w-1-40"
+          ],
+          "area": 18,
+          "floorTexture": "light-oak",
+          "color": "#dce3e6",
+          "roomType": "utility",
+          "details": {
+            "note": "Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-link",
+          "name": "Дулаан шилэн хонгил",
+          "walls": [
+            "w-1-44",
+            "w-1-45",
+            "w-1-46",
+            "w-1-25"
+          ],
+          "area": 10,
+          "floorTexture": "light-oak",
+          "color": "#e9e6dc",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "hallway",
+            "note": "Үндсэн хауснаас спорт цогцолбор руу гадаа гарахгүй холбогдоно."
+          }
+        },
+        {
+          "id": "r-sporthallway",
+          "name": "Спортын дотор коридор",
+          "walls": [
+            "w-1-47",
+            "w-1-48",
+            "w-1-49",
+            "w-1-50",
+            "w-1-45",
+            "w-1-51"
+          ],
+          "area": 30,
+          "floorTexture": "light-oak",
+          "color": "#e9e6dc",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "hallway",
+            "note": "Зөвхөн Олон зориулалттай спорт заал-ний доторх хэсэг. Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-sport",
+          "name": "Олон зориулалттай спорт заал",
+          "walls": [
+            "w-1-52",
+            "w-1-53",
+            "w-1-54",
+            "w-1-55",
+            "w-1-56",
+            "w-1-57",
+            "w-1-58",
+            "w-1-59",
+            "w-1-60",
+            "w-1-48"
+          ],
+          "area": 300,
+          "floorTexture": "light-oak",
+          "color": "#dce3e6",
+          "roomType": "utility",
+          "details": {
+            "note": "Сагсан бөмбөг, бадминтон, ширээний теннис."
+          }
+        },
+        {
+          "id": "r-gym",
+          "name": "Фитнесийн өрөө",
+          "walls": [
+            "w-1-49",
+            "w-1-54",
+            "w-1-61",
+            "w-1-62",
+            "w-1-63"
+          ],
+          "area": 30,
+          "floorTexture": "light-oak",
+          "color": "#dce3e6",
+          "roomType": "utility",
+          "details": {
+            "note": "Зөвхөн Олон зориулалттай спорт заал-ний доторх хэсэг. Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-sauna",
+          "name": "Саун",
+          "walls": [
+            "w-1-55",
+            "w-1-64",
+            "w-1-65",
+            "w-1-61"
+          ],
+          "area": 15,
+          "floorTexture": "walnut",
+          "color": "#dce3e6",
+          "roomType": "utility",
+          "details": {
+            "note": "Зөвхөн Олон зориулалттай спорт заал-ний доторх хэсэг. Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-shower",
+          "name": "Шүршүүр",
+          "walls": [
+            "w-1-56",
+            "w-1-66",
+            "w-1-67",
+            "w-1-64"
+          ],
+          "area": 15,
+          "floorTexture": "ceramic-gray",
+          "color": "#dce3e6",
+          "roomType": "utility",
+          "details": {
+            "note": "Зөвхөн Олон зориулалттай спорт заал-ний доторх хэсэг. Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-changing",
+          "name": "Хувцас солих өрөө",
+          "walls": [
+            "w-1-57",
+            "w-1-68",
+            "w-1-69",
+            "w-1-70",
+            "w-1-66"
+          ],
+          "area": 20,
+          "floorTexture": "light-oak",
+          "color": "#dce3e6",
+          "roomType": "utility",
+          "details": {
+            "note": "Зөвхөн Олон зориулалттай спорт заал-ний доторх хэсэг. Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-sportwc",
+          "name": "Спортын ариун цэврийн өрөө",
+          "walls": [
+            "w-1-58",
+            "w-1-71",
+            "w-1-72",
+            "w-1-68"
+          ],
+          "area": 4,
+          "floorTexture": "ceramic-gray",
+          "color": "#dce3e6",
+          "roomType": "utility",
+          "details": {
+            "roomType": "bathroom",
+            "note": "Зөвхөн Олон зориулалттай спорт заал-ний доторх хэсэг. Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-sportstore",
+          "name": "Спорт хэрэгслийн агуулах",
+          "walls": [
+            "w-1-59",
+            "w-1-73",
+            "w-1-74",
+            "w-1-71"
+          ],
+          "area": 6,
+          "floorTexture": "light-oak",
+          "color": "#dce3e6",
+          "roomType": "utility",
+          "details": {
+            "note": "Зөвхөн Олон зориулалттай спорт заал-ний доторх хэсэг. Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-sportlounge",
+          "name": "Спортын туслах амрах хэсэг",
+          "walls": [
+            "w-1-60",
+            "w-1-75",
+            "w-1-76",
+            "w-1-69",
+            "w-1-72",
+            "w-1-74",
+            "w-1-73"
+          ],
+          "area": 20,
+          "floorTexture": "light-oak",
+          "color": "#dce3e6",
+          "roomType": "utility",
+          "details": {
+            "note": "Зөвхөн Олон зориулалттай спорт заал-ний доторх хэсэг. Концепцын жишиг хэмжээ."
+          }
+        }
+      ],
+      "furniture": [
+        {
+          "id": "f-1-1",
+          "catalogId": "car_suv",
+          "position": {
+            "x": 140,
+            "y": 1060
+          },
+          "rotation": 0,
+          "color": "#414747",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-2",
+          "catalogId": "car_sedan",
+          "position": {
+            "x": 420,
+            "y": 1060
+          },
+          "rotation": 0,
+          "color": "#eee7dc",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-3",
+          "catalogId": "car_suv",
+          "position": {
+            "x": 710,
+            "y": 1060
+          },
+          "rotation": 0,
+          "color": "#414747",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-4",
+          "catalogId": "car_sedan",
+          "position": {
+            "x": 990,
+            "y": 1060
+          },
+          "rotation": 0,
+          "color": "#eee7dc",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-5",
+          "catalogId": "chair",
+          "position": {
+            "x": 120,
+            "y": 220
+          },
+          "rotation": 180,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-6",
+          "catalogId": "chair",
+          "position": {
+            "x": 285,
+            "y": 220
+          },
+          "rotation": 180,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-7",
+          "catalogId": "chair",
+          "position": {
+            "x": 450,
+            "y": 220
+          },
+          "rotation": 180,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-8",
+          "catalogId": "chair",
+          "position": {
+            "x": 615,
+            "y": 220
+          },
+          "rotation": 180,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-9",
+          "catalogId": "chair",
+          "position": {
+            "x": 120,
+            "y": 370
+          },
+          "rotation": 180,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-10",
+          "catalogId": "chair",
+          "position": {
+            "x": 285,
+            "y": 370
+          },
+          "rotation": 180,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-11",
+          "catalogId": "chair",
+          "position": {
+            "x": 450,
+            "y": 370
+          },
+          "rotation": 180,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-12",
+          "catalogId": "chair",
+          "position": {
+            "x": 615,
+            "y": 370
+          },
+          "rotation": 180,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-13",
+          "catalogId": "television",
+          "position": {
+            "x": 375,
+            "y": 38
+          },
+          "rotation": 0,
+          "color": "#414944",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 350,
+          "depth": 10,
+          "height": 180
+        },
+        {
+          "id": "f-1-14",
+          "catalogId": "storage",
+          "position": {
+            "x": 820,
+            "y": 165
+          },
+          "rotation": 0,
+          "color": "#bdbfc0",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-15",
+          "catalogId": "storage",
+          "position": {
+            "x": 940,
+            "y": 165
+          },
+          "rotation": 0,
+          "color": "#bdbfc0",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-16",
+          "catalogId": "storage",
+          "position": {
+            "x": 1070,
+            "y": 165
+          },
+          "rotation": 0,
+          "color": "#bdbfc0",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-17",
+          "catalogId": "sofa",
+          "position": {
+            "x": 1700,
+            "y": 240
+          },
+          "rotation": 0,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 300
+        },
+        {
+          "id": "f-1-18",
+          "catalogId": "sofa",
+          "position": {
+            "x": 2080,
+            "y": 240
+          },
+          "rotation": 0,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 300
+        },
+        {
+          "id": "f-1-19",
+          "catalogId": "chair",
+          "position": {
+            "x": 1600,
+            "y": 400
+          },
+          "rotation": 90,
+          "color": "#82947c",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-20",
+          "catalogId": "chair",
+          "position": {
+            "x": 2200,
+            "y": 400
+          },
+          "rotation": 270,
+          "color": "#82947c",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-21",
+          "catalogId": "coffee_table",
+          "position": {
+            "x": 1900,
+            "y": 390
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 170,
+          "depth": 90
+        },
+        {
+          "id": "f-1-22",
+          "catalogId": "rug",
+          "position": {
+            "x": 1900,
+            "y": 355
+          },
+          "rotation": 90,
+          "color": "#c9baa8",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 360,
+          "depth": 560
+        },
+        {
+          "id": "f-1-23",
+          "catalogId": "tv_stand",
+          "position": {
+            "x": 1900,
+            "y": 45
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 250
+        },
+        {
+          "id": "f-1-24",
+          "catalogId": "television",
+          "position": {
+            "x": 1900,
+            "y": 30
+          },
+          "rotation": 0,
+          "color": "#414944",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 220,
+          "depth": 8,
+          "height": 120
+        },
+        {
+          "id": "f-1-25",
+          "catalogId": "floor_plant",
+          "position": {
+            "x": 2490,
+            "y": 100
+          },
+          "rotation": 0,
+          "color": "#82947c",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-26",
+          "catalogId": "bookshelf",
+          "position": {
+            "x": 1460,
+            "y": 160
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-27",
+          "catalogId": "counter",
+          "position": {
+            "x": 2675,
+            "y": 55
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 120
+        },
+        {
+          "id": "f-1-28",
+          "catalogId": "counter",
+          "position": {
+            "x": 2800,
+            "y": 55
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 120
+        },
+        {
+          "id": "f-1-29",
+          "catalogId": "counter",
+          "position": {
+            "x": 2925,
+            "y": 55
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 120
+        },
+        {
+          "id": "f-1-30",
+          "catalogId": "counter",
+          "position": {
+            "x": 3050,
+            "y": 55
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 120
+        },
+        {
+          "id": "f-1-31",
+          "catalogId": "fridge",
+          "position": {
+            "x": 3270,
+            "y": 65
+          },
+          "rotation": 0,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-32",
+          "catalogId": "stove",
+          "position": {
+            "x": 3090,
+            "y": 55
+          },
+          "rotation": 0,
+          "color": "#414944",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-33",
+          "catalogId": "sink_k",
+          "position": {
+            "x": 2860,
+            "y": 215
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-34",
+          "catalogId": "counter",
+          "position": {
+            "x": 3000,
+            "y": 215
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 200,
+          "depth": 85
+        },
+        {
+          "id": "f-1-35",
+          "catalogId": "dining_table",
+          "position": {
+            "x": 3010,
+            "y": 465
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 240,
+          "depth": 110
+        },
+        {
+          "id": "f-1-36",
+          "catalogId": "dining_chair",
+          "position": {
+            "x": 2920,
+            "y": 375
+          },
+          "rotation": 180,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-37",
+          "catalogId": "dining_chair",
+          "position": {
+            "x": 2920,
+            "y": 555
+          },
+          "rotation": 0,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-38",
+          "catalogId": "dining_chair",
+          "position": {
+            "x": 3010,
+            "y": 375
+          },
+          "rotation": 180,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-39",
+          "catalogId": "dining_chair",
+          "position": {
+            "x": 3010,
+            "y": 555
+          },
+          "rotation": 0,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-40",
+          "catalogId": "dining_chair",
+          "position": {
+            "x": 3100,
+            "y": 375
+          },
+          "rotation": 180,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-41",
+          "catalogId": "dining_chair",
+          "position": {
+            "x": 3100,
+            "y": 555
+          },
+          "rotation": 0,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-42",
+          "catalogId": "sofa",
+          "position": {
+            "x": 1560,
+            "y": 1130
+          },
+          "rotation": 90,
+          "color": "#414944",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-43",
+          "catalogId": "television",
+          "position": {
+            "x": 1440,
+            "y": 1120
+          },
+          "rotation": 90,
+          "color": "#414944",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 150,
+          "depth": 8,
+          "height": 88
+        },
+        {
+          "id": "f-1-44",
+          "catalogId": "table",
+          "position": {
+            "x": 1765,
+            "y": 1125
+          },
+          "rotation": 90,
+          "color": "#82947c",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 235,
+          "depth": 130
+        },
+        {
+          "id": "f-1-45",
+          "catalogId": "desk",
+          "position": {
+            "x": 1760,
+            "y": 1325
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-46",
+          "catalogId": "office_chair",
+          "position": {
+            "x": 1760,
+            "y": 1240
+          },
+          "rotation": 180,
+          "color": "#414944",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-47",
+          "catalogId": "desk",
+          "position": {
+            "x": 1950,
+            "y": 1325
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-48",
+          "catalogId": "office_chair",
+          "position": {
+            "x": 1950,
+            "y": 1240
+          },
+          "rotation": 180,
+          "color": "#414944",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-49",
+          "catalogId": "bookshelf",
+          "position": {
+            "x": 2065,
+            "y": 925
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-50",
+          "catalogId": "bench_outdoor",
+          "position": {
+            "x": 2150,
+            "y": 1200
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-51",
+          "catalogId": "floor_plant",
+          "position": {
+            "x": 2630,
+            "y": 1330
+          },
+          "rotation": 0,
+          "color": "#82947c",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-52",
+          "catalogId": "toilet",
+          "position": {
+            "x": 2850,
+            "y": 1040
+          },
+          "rotation": 180,
+          "color": "#e8e5dd",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-53",
+          "catalogId": "sink_b",
+          "position": {
+            "x": 2850,
+            "y": 855
+          },
+          "rotation": 180,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-54",
+          "catalogId": "wardrobe",
+          "position": {
+            "x": 2865,
+            "y": 1180
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-55",
+          "catalogId": "wardrobe",
+          "position": {
+            "x": 2865,
+            "y": 1310
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-56",
+          "catalogId": "storage",
+          "position": {
+            "x": 3340,
+            "y": 940
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-57",
+          "catalogId": "storage",
+          "position": {
+            "x": 3340,
+            "y": 1100
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-58",
+          "catalogId": "storage",
+          "position": {
+            "x": 3340,
+            "y": 1270
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-59",
+          "catalogId": "bench_outdoor",
+          "position": {
+            "x": 3980,
+            "y": 1920
+          },
+          "rotation": 0,
+          "color": "#414944",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-60",
+          "catalogId": "bench_outdoor",
+          "position": {
+            "x": 4360,
+            "y": 1920
+          },
+          "rotation": 0,
+          "color": "#414944",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-61",
+          "catalogId": "imported_object",
+          "position": {
+            "x": 4010,
+            "y": 1680
+          },
+          "rotation": 0,
+          "color": "#434a4a",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 70,
+          "depth": 160,
+          "height": 140,
+          "sourceCategory": "Treadmill (placeholder)"
+        },
+        {
+          "id": "f-1-62",
+          "catalogId": "imported_object",
+          "position": {
+            "x": 4150,
+            "y": 1680
+          },
+          "rotation": 0,
+          "color": "#434a4a",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 70,
+          "depth": 160,
+          "height": 140,
+          "sourceCategory": "Treadmill (placeholder)"
+        },
+        {
+          "id": "f-1-63",
+          "catalogId": "imported_object",
+          "position": {
+            "x": 4290,
+            "y": 1680
+          },
+          "rotation": 0,
+          "color": "#434a4a",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 70,
+          "depth": 160,
+          "height": 140,
+          "sourceCategory": "Stationary bike (placeholder)"
+        },
+        {
+          "id": "f-1-64",
+          "catalogId": "bench_outdoor",
+          "position": {
+            "x": 4650,
+            "y": 1950
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 260,
+          "depth": 55,
+          "height": 45
+        },
+        {
+          "id": "f-1-65",
+          "catalogId": "bench_outdoor",
+          "position": {
+            "x": 4545,
+            "y": 1780
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 240,
+          "depth": 55,
+          "height": 45
+        },
+        {
+          "id": "f-1-66",
+          "catalogId": "shower",
+          "position": {
+            "x": 4870,
+            "y": 1930
+          },
+          "rotation": 0,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-67",
+          "catalogId": "shower",
+          "position": {
+            "x": 5020,
+            "y": 1930
+          },
+          "rotation": 0,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-68",
+          "catalogId": "wardrobe",
+          "position": {
+            "x": 5170,
+            "y": 1950
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-69",
+          "catalogId": "wardrobe",
+          "position": {
+            "x": 5300,
+            "y": 1950
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-70",
+          "catalogId": "wardrobe",
+          "position": {
+            "x": 5430,
+            "y": 1950
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-71",
+          "catalogId": "bench_outdoor",
+          "position": {
+            "x": 5300,
+            "y": 1770
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 240
+        },
+        {
+          "id": "f-1-72",
+          "catalogId": "toilet",
+          "position": {
+            "x": 5650,
+            "y": 1650
+          },
+          "rotation": 0,
+          "color": "#ece9e2",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-73",
+          "catalogId": "sink_b",
+          "position": {
+            "x": 5540,
+            "y": 1650
+          },
+          "rotation": 90,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-74",
+          "catalogId": "storage",
+          "position": {
+            "x": 5850,
+            "y": 1655
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-75",
+          "catalogId": "sofa",
+          "position": {
+            "x": 5810,
+            "y": 1920
+          },
+          "rotation": 0,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-76",
+          "catalogId": "coffee_table",
+          "position": {
+            "x": 5810,
+            "y": 1830
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-1-77",
+          "catalogId": "imported_object",
+          "position": {
+            "x": 4165,
+            "y": 750
+          },
+          "rotation": 90,
+          "color": "#c1c3b8",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 180,
+          "depth": 15,
+          "height": 105,
+          "elevation": 290,
+          "sourceCategory": "Basketball backboard placeholder"
+        },
+        {
+          "id": "f-1-78",
+          "catalogId": "imported_object",
+          "position": {
+            "x": 6035,
+            "y": 750
+          },
+          "rotation": 90,
+          "color": "#c1c3b8",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 180,
+          "depth": 15,
+          "height": 105,
+          "elevation": 290,
+          "sourceCategory": "Basketball backboard placeholder"
+        },
+        {
+          "id": "f-tree--10",
+          "catalogId": "tree_pine",
+          "position": {
+            "x": 400,
+            "y": -300
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-tree--4",
+          "catalogId": "tree_pine",
+          "position": {
+            "x": 1000,
+            "y": -300
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-tree-2",
+          "catalogId": "tree_pine",
+          "position": {
+            "x": 1600,
+            "y": -300
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-tree-9",
+          "catalogId": "tree_pine",
+          "position": {
+            "x": 2300,
+            "y": -300
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-tree-16",
+          "catalogId": "tree_pine",
+          "position": {
+            "x": 3000,
+            "y": -300
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-tree-23",
+          "catalogId": "tree_pine",
+          "position": {
+            "x": 3700,
+            "y": -300
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-tree-30",
+          "catalogId": "tree_pine",
+          "position": {
+            "x": 4400,
+            "y": -300
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-tree-39",
+          "catalogId": "tree_pine",
+          "position": {
+            "x": 5300,
+            "y": -300
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-tree-46",
+          "catalogId": "tree_pine",
+          "position": {
+            "x": 6000,
+            "y": -300
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      ],
+      "stairs": [
+        {
+          "id": "stairs-main",
+          "position": {
+            "x": 3000,
+            "y": 1080
+          },
+          "width": 160,
+          "depth": 470,
+          "riserCount": 20,
+          "rotation": 0,
+          "stairType": "straight",
+          "direction": "up",
+          "height": 360
+        }
+      ],
+      "columns": [],
+      "guides": [],
+      "measurements": [],
+      "annotations": [],
+      "textAnnotations": [],
+      "groups": []
+    },
+    {
+      "id": "upper",
+      "name": "II давхар",
+      "level": 1,
+      "elevation": 360,
+      "slabThickness": 20,
+      "walls": [
+        {
+          "id": "w-2-1",
+          "start": {
+            "x": 1400,
+            "y": 0
+          },
+          "end": {
+            "x": 2000,
+            "y": 0
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-2",
+          "start": {
+            "x": 2000,
+            "y": 0
+          },
+          "end": {
+            "x": 2000,
+            "y": 300
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-3",
+          "start": {
+            "x": 2000,
+            "y": 300
+          },
+          "end": {
+            "x": 2000,
+            "y": 600
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-4",
+          "start": {
+            "x": 1400,
+            "y": 600
+          },
+          "end": {
+            "x": 2000,
+            "y": 600
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-5",
+          "start": {
+            "x": 1400,
+            "y": 0
+          },
+          "end": {
+            "x": 1400,
+            "y": 600
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-6",
+          "start": {
+            "x": 2000,
+            "y": 0
+          },
+          "end": {
+            "x": 2400,
+            "y": 0
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-7",
+          "start": {
+            "x": 2400,
+            "y": 0
+          },
+          "end": {
+            "x": 2400,
+            "y": 300
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-8",
+          "start": {
+            "x": 2000,
+            "y": 300
+          },
+          "end": {
+            "x": 2400,
+            "y": 300
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-9",
+          "start": {
+            "x": 2400,
+            "y": 300
+          },
+          "end": {
+            "x": 2400,
+            "y": 600
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-10",
+          "start": {
+            "x": 2000,
+            "y": 600
+          },
+          "end": {
+            "x": 2400,
+            "y": 600
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-11",
+          "start": {
+            "x": 2400,
+            "y": 0
+          },
+          "end": {
+            "x": 2700,
+            "y": 0
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-12",
+          "start": {
+            "x": 2700,
+            "y": 0
+          },
+          "end": {
+            "x": 2700,
+            "y": 250
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-13",
+          "start": {
+            "x": 2700,
+            "y": 250
+          },
+          "end": {
+            "x": 2900,
+            "y": 250
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-14",
+          "start": {
+            "x": 2900,
+            "y": 250
+          },
+          "end": {
+            "x": 2900,
+            "y": 600
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-15",
+          "start": {
+            "x": 2400,
+            "y": 600
+          },
+          "end": {
+            "x": 2900,
+            "y": 600
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-16",
+          "start": {
+            "x": 2700,
+            "y": 0
+          },
+          "end": {
+            "x": 2900,
+            "y": 0
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-17",
+          "start": {
+            "x": 2900,
+            "y": 0
+          },
+          "end": {
+            "x": 2900,
+            "y": 250
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-18",
+          "start": {
+            "x": 2900,
+            "y": 0
+          },
+          "end": {
+            "x": 3200,
+            "y": 0
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-19",
+          "start": {
+            "x": 3200,
+            "y": 0
+          },
+          "end": {
+            "x": 3200,
+            "y": 250
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-20",
+          "start": {
+            "x": 3200,
+            "y": 250
+          },
+          "end": {
+            "x": 3400,
+            "y": 250
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-21",
+          "start": {
+            "x": 3400,
+            "y": 250
+          },
+          "end": {
+            "x": 3400,
+            "y": 600
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-22",
+          "start": {
+            "x": 2900,
+            "y": 600
+          },
+          "end": {
+            "x": 3400,
+            "y": 600
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-23",
+          "start": {
+            "x": 3200,
+            "y": 0
+          },
+          "end": {
+            "x": 3400,
+            "y": 0
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-24",
+          "start": {
+            "x": 3400,
+            "y": 0
+          },
+          "end": {
+            "x": 3400,
+            "y": 250
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-25",
+          "start": {
+            "x": 3400,
+            "y": 600
+          },
+          "end": {
+            "x": 3400,
+            "y": 800
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-26",
+          "start": {
+            "x": 1400,
+            "y": 800
+          },
+          "end": {
+            "x": 1850,
+            "y": 800
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-27",
+          "start": {
+            "x": 1850,
+            "y": 800
+          },
+          "end": {
+            "x": 2300,
+            "y": 800
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-28",
+          "start": {
+            "x": 2300,
+            "y": 800
+          },
+          "end": {
+            "x": 2900,
+            "y": 800
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-29",
+          "start": {
+            "x": 2900,
+            "y": 800
+          },
+          "end": {
+            "x": 3100,
+            "y": 800
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-30",
+          "start": {
+            "x": 3100,
+            "y": 800
+          },
+          "end": {
+            "x": 3400,
+            "y": 800
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-31",
+          "start": {
+            "x": 1400,
+            "y": 600
+          },
+          "end": {
+            "x": 1400,
+            "y": 800
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-32",
+          "start": {
+            "x": 1850,
+            "y": 800
+          },
+          "end": {
+            "x": 1850,
+            "y": 1150
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-33",
+          "start": {
+            "x": 1650,
+            "y": 1150
+          },
+          "end": {
+            "x": 1850,
+            "y": 1150
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-34",
+          "start": {
+            "x": 1650,
+            "y": 1150
+          },
+          "end": {
+            "x": 1650,
+            "y": 1400
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-35",
+          "start": {
+            "x": 1400,
+            "y": 1400
+          },
+          "end": {
+            "x": 1650,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-36",
+          "start": {
+            "x": 1400,
+            "y": 800
+          },
+          "end": {
+            "x": 1400,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-37",
+          "start": {
+            "x": 1850,
+            "y": 1150
+          },
+          "end": {
+            "x": 1850,
+            "y": 1400
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-38",
+          "start": {
+            "x": 1650,
+            "y": 1400
+          },
+          "end": {
+            "x": 1850,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-39",
+          "start": {
+            "x": 2300,
+            "y": 800
+          },
+          "end": {
+            "x": 2300,
+            "y": 1150
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-40",
+          "start": {
+            "x": 2100,
+            "y": 1150
+          },
+          "end": {
+            "x": 2300,
+            "y": 1150
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-41",
+          "start": {
+            "x": 2100,
+            "y": 1150
+          },
+          "end": {
+            "x": 2100,
+            "y": 1400
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-42",
+          "start": {
+            "x": 1850,
+            "y": 1400
+          },
+          "end": {
+            "x": 2100,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-43",
+          "start": {
+            "x": 2300,
+            "y": 1150
+          },
+          "end": {
+            "x": 2300,
+            "y": 1200
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-44",
+          "start": {
+            "x": 2300,
+            "y": 1200
+          },
+          "end": {
+            "x": 2300,
+            "y": 1400
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-45",
+          "start": {
+            "x": 2100,
+            "y": 1400
+          },
+          "end": {
+            "x": 2300,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-46",
+          "start": {
+            "x": 2900,
+            "y": 800
+          },
+          "end": {
+            "x": 2900,
+            "y": 1200
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-47",
+          "start": {
+            "x": 2300,
+            "y": 1200
+          },
+          "end": {
+            "x": 2900,
+            "y": 1200
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-48",
+          "start": {
+            "x": 2900,
+            "y": 1200
+          },
+          "end": {
+            "x": 2900,
+            "y": 1400
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-49",
+          "start": {
+            "x": 2300,
+            "y": 1400
+          },
+          "end": {
+            "x": 2900,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-50",
+          "start": {
+            "x": 3100,
+            "y": 800
+          },
+          "end": {
+            "x": 3100,
+            "y": 1200
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-51",
+          "start": {
+            "x": 3100,
+            "y": 1200
+          },
+          "end": {
+            "x": 3100,
+            "y": 1400
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-52",
+          "start": {
+            "x": 2900,
+            "y": 1400
+          },
+          "end": {
+            "x": 3100,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-53",
+          "start": {
+            "x": 3400,
+            "y": 800
+          },
+          "end": {
+            "x": 3400,
+            "y": 1200
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-54",
+          "start": {
+            "x": 3100,
+            "y": 1200
+          },
+          "end": {
+            "x": 3400,
+            "y": 1200
+          },
+          "thickness": 15,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-55",
+          "start": {
+            "x": 3400,
+            "y": 1200
+          },
+          "end": {
+            "x": 3400,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        },
+        {
+          "id": "w-2-56",
+          "start": {
+            "x": 3100,
+            "y": 1400
+          },
+          "end": {
+            "x": 3400,
+            "y": 1400
+          },
+          "thickness": 25,
+          "height": 300,
+          "color": "#e5d9ce",
+          "interiorColor": "#f2e9df",
+          "exteriorColor": "#c7b59b"
+        }
+      ],
+      "doors": [
+        {
+          "id": "d-2-1",
+          "wallId": "w-2-4",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-2-2",
+          "wallId": "w-2-2",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-2-3",
+          "wallId": "w-2-3",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-2-4",
+          "wallId": "w-2-15",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-2-5",
+          "wallId": "w-2-12",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-2-6",
+          "wallId": "w-2-22",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-2-7",
+          "wallId": "w-2-19",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-2-8",
+          "wallId": "w-2-26",
+          "position": 0.4444444444444444,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-2-9",
+          "wallId": "w-2-34",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-2-10",
+          "wallId": "w-2-27",
+          "position": 0.4444444444444444,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-2-11",
+          "wallId": "w-2-41",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": true
+        },
+        {
+          "id": "d-2-12",
+          "wallId": "w-2-28",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-2-13",
+          "wallId": "w-2-47",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-2-14",
+          "wallId": "w-2-29",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-2-15",
+          "wallId": "w-2-30",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": false
+        },
+        {
+          "id": "d-2-16",
+          "wallId": "w-2-51",
+          "position": 0.5,
+          "width": 90,
+          "height": 215,
+          "type": "single",
+          "swingDirection": "left",
+          "flipSide": true
+        }
+      ],
+      "windows": [
+        {
+          "id": "win-2-1",
+          "wallId": "w-2-1",
+          "position": 0.25,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-2-2",
+          "wallId": "w-2-1",
+          "position": 0.75,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-2-3",
+          "wallId": "w-2-5",
+          "position": 0.25,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-2-4",
+          "wallId": "w-2-5",
+          "position": 0.75,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-2-5",
+          "wallId": "w-2-11",
+          "position": 0.5,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-2-6",
+          "wallId": "w-2-18",
+          "position": 0.5,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-2-7",
+          "wallId": "w-2-21",
+          "position": 0.5,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-2-8",
+          "wallId": "w-2-35",
+          "position": 0.5,
+          "width": 210,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-2-9",
+          "wallId": "w-2-36",
+          "position": 0.25,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-2-10",
+          "wallId": "w-2-36",
+          "position": 0.75,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-2-11",
+          "wallId": "w-2-42",
+          "position": 0.5,
+          "width": 210,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-2-12",
+          "wallId": "w-2-49",
+          "position": 0.25,
+          "width": 250,
+          "height": 245,
+          "sillHeight": 30,
+          "type": "fixed"
+        },
+        {
+          "id": "win-2-13",
+          "wallId": "w-2-49",
+          "position": 0.75,
+          "width": 250,
+          "height": 245,
+          "sillHeight": 30,
+          "type": "fixed"
+        },
+        {
+          "id": "win-2-14",
+          "wallId": "w-2-55",
+          "position": 0.5,
+          "width": 160,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        },
+        {
+          "id": "win-2-15",
+          "wallId": "w-2-56",
+          "position": 0.5,
+          "width": 250,
+          "height": 170,
+          "sillHeight": 85,
+          "type": "fixed"
+        }
+      ],
+      "rooms": [
+        {
+          "id": "r-master",
+          "name": "Мастер унтлагын өрөө",
+          "walls": [
+            "w-2-1",
+            "w-2-2",
+            "w-2-3",
+            "w-2-4",
+            "w-2-5"
+          ],
+          "area": 36,
+          "floorTexture": "light-oak",
+          "color": "#e7d4b8",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "bedroom",
+            "note": "Нэг цогц хувийн өрөө. Хувцасны болон ариун цэврийн өрөө нь коридороос тусдаа орохгүй."
+          }
+        },
+        {
+          "id": "r-mastercloset",
+          "name": "Мастерын хувцасны өрөө",
+          "walls": [
+            "w-2-6",
+            "w-2-7",
+            "w-2-8",
+            "w-2-2"
+          ],
+          "area": 12,
+          "floorTexture": "light-oak",
+          "color": "#e7d4b8",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "closet",
+            "note": "Зөвхөн Мастер унтлагын өрөө-ний доторх хэсэг. Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-masterbath",
+          "name": "Мастерын ариун цэврийн өрөө",
+          "walls": [
+            "w-2-8",
+            "w-2-9",
+            "w-2-10",
+            "w-2-3"
+          ],
+          "area": 12,
+          "floorTexture": "ceramic-gray",
+          "color": "#e7d4b8",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "bathroom",
+            "note": "Зөвхөн Мастер унтлагын өрөө-ний доторх хэсэг. Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-child1",
+          "name": "Хүүхдийн өрөө 1",
+          "walls": [
+            "w-2-11",
+            "w-2-12",
+            "w-2-13",
+            "w-2-14",
+            "w-2-15",
+            "w-2-7",
+            "w-2-9"
+          ],
+          "area": 25,
+          "floorTexture": "light-oak",
+          "color": "#e7d4b8",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "bedroom",
+            "note": "Өөрийн ор, хичээлийн ширээ, зөвхөн дотроосоо орох хувцасны хэсэгтэй."
+          }
+        },
+        {
+          "id": "r-closet1",
+          "name": "Хүүхдийн хувцасны өрөө 1",
+          "walls": [
+            "w-2-16",
+            "w-2-17",
+            "w-2-13",
+            "w-2-12"
+          ],
+          "area": 5,
+          "floorTexture": "light-oak",
+          "color": "#e7d4b8",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "closet",
+            "note": "Зөвхөн Хүүхдийн өрөө 1-ний доторх хэсэг. Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-child2",
+          "name": "Хүүхдийн өрөө 2",
+          "walls": [
+            "w-2-18",
+            "w-2-19",
+            "w-2-20",
+            "w-2-21",
+            "w-2-22",
+            "w-2-17",
+            "w-2-14"
+          ],
+          "area": 25,
+          "floorTexture": "light-oak",
+          "color": "#e7d4b8",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "bedroom",
+            "note": "Өөрийн ор, хичээлийн ширээ, зөвхөн дотроосоо орох хувцасны хэсэгтэй."
+          }
+        },
+        {
+          "id": "r-closet2",
+          "name": "Хүүхдийн хувцасны өрөө 2",
+          "walls": [
+            "w-2-23",
+            "w-2-24",
+            "w-2-20",
+            "w-2-19"
+          ],
+          "area": 5,
+          "floorTexture": "light-oak",
+          "color": "#e7d4b8",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "closet",
+            "note": "Зөвхөн Хүүхдийн өрөө 2-ний доторх хэсэг. Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-hall2",
+          "name": "II давхрын холбох хонгил",
+          "walls": [
+            "w-2-4",
+            "w-2-10",
+            "w-2-15",
+            "w-2-22",
+            "w-2-25",
+            "w-2-26",
+            "w-2-27",
+            "w-2-28",
+            "w-2-29",
+            "w-2-30",
+            "w-2-31"
+          ],
+          "area": 40,
+          "floorTexture": "light-oak",
+          "color": "#e9e6dc",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "hallway",
+            "note": "Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-child3",
+          "name": "Хүүхдийн өрөө 3",
+          "walls": [
+            "w-2-26",
+            "w-2-32",
+            "w-2-33",
+            "w-2-34",
+            "w-2-35",
+            "w-2-36"
+          ],
+          "area": 22,
+          "floorTexture": "light-oak",
+          "color": "#e7d4b8",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "bedroom",
+            "note": "Өөрийн ор, хичээлийн ширээ, зөвхөн дотроосоо орох хувцасны хэсэгтэй."
+          }
+        },
+        {
+          "id": "r-closet3",
+          "name": "Хүүхдийн хувцасны өрөө 3",
+          "walls": [
+            "w-2-33",
+            "w-2-37",
+            "w-2-38",
+            "w-2-34"
+          ],
+          "area": 5,
+          "floorTexture": "light-oak",
+          "color": "#e7d4b8",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "closet",
+            "note": "Зөвхөн Хүүхдийн өрөө 3-ний доторх хэсэг. Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-child4",
+          "name": "Хүүхдийн өрөө 4",
+          "walls": [
+            "w-2-27",
+            "w-2-39",
+            "w-2-40",
+            "w-2-41",
+            "w-2-42",
+            "w-2-32",
+            "w-2-37"
+          ],
+          "area": 22,
+          "floorTexture": "light-oak",
+          "color": "#e7d4b8",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "bedroom",
+            "note": "Өөрийн ор, хичээлийн ширээ, зөвхөн дотроосоо орох хувцасны хэсэгтэй."
+          }
+        },
+        {
+          "id": "r-closet4",
+          "name": "Хүүхдийн хувцасны өрөө 4",
+          "walls": [
+            "w-2-40",
+            "w-2-43",
+            "w-2-44",
+            "w-2-45",
+            "w-2-41"
+          ],
+          "area": 5,
+          "floorTexture": "light-oak",
+          "color": "#e7d4b8",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "closet",
+            "note": "Зөвхөн Хүүхдийн өрөө 4-ний доторх хэсэг. Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-office",
+          "name": "Хосын ажлын / амралтын өрөө",
+          "walls": [
+            "w-2-28",
+            "w-2-46",
+            "w-2-47",
+            "w-2-39",
+            "w-2-43"
+          ],
+          "area": 24,
+          "floorTexture": "light-oak",
+          "color": "#e7d4b8",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "office",
+            "note": "Зөвхөн эхнэр, нөхрийн хувийн жижиг тайван орон зай."
+          }
+        },
+        {
+          "id": "r-balcony",
+          "name": "Дулаан шилэн лоджи",
+          "walls": [
+            "w-2-47",
+            "w-2-48",
+            "w-2-49",
+            "w-2-44"
+          ],
+          "area": 12,
+          "floorTexture": "light-oak",
+          "color": "#e7d4b8",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "office",
+            "note": "Зөвхөн Хосын ажлын / амралтын өрөө-ний доторх хэсэг. Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-stair2",
+          "name": "Шат ба тавцан",
+          "walls": [
+            "w-2-29",
+            "w-2-50",
+            "w-2-51",
+            "w-2-52",
+            "w-2-46",
+            "w-2-48"
+          ],
+          "area": 12,
+          "floorTexture": "light-oak",
+          "color": "#e9e6dc",
+          "roomType": "indoor",
+          "details": {
+            "roomType": "hallway",
+            "note": "Шатны бодит байрлал, тавцангийн хэмжээг архитектор баталгаажуулна."
+          }
+        },
+        {
+          "id": "r-kidsbath",
+          "name": "Хүүхдийн нийтийн ариун цэврийн өрөө",
+          "walls": [
+            "w-2-30",
+            "w-2-53",
+            "w-2-54",
+            "w-2-50"
+          ],
+          "area": 12,
+          "floorTexture": "ceramic-gray",
+          "color": "#dce3e6",
+          "roomType": "utility",
+          "details": {
+            "roomType": "bathroom",
+            "note": "Концепцын жишиг хэмжээ."
+          }
+        },
+        {
+          "id": "r-laundry",
+          "name": "Угаалгын өрөө",
+          "walls": [
+            "w-2-54",
+            "w-2-55",
+            "w-2-56",
+            "w-2-51"
+          ],
+          "area": 6,
+          "floorTexture": "ceramic-gray",
+          "color": "#dce3e6",
+          "roomType": "utility",
+          "details": {
+            "roomType": "laundryRoom",
+            "note": "Концепцын жишиг хэмжээ."
+          }
+        }
+      ],
+      "furniture": [
+        {
+          "id": "f-2-1",
+          "catalogId": "bed_queen",
+          "position": {
+            "x": 1680,
+            "y": 200
+          },
+          "rotation": 90,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 230,
+          "depth": 190
+        },
+        {
+          "id": "f-2-2",
+          "catalogId": "nightstand",
+          "position": {
+            "x": 1525,
+            "y": 160
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-3",
+          "catalogId": "nightstand",
+          "position": {
+            "x": 1825,
+            "y": 160
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-4",
+          "catalogId": "rug",
+          "position": {
+            "x": 1680,
+            "y": 260
+          },
+          "rotation": 0,
+          "color": "#dcd0bd",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 340,
+          "depth": 340
+        },
+        {
+          "id": "f-2-5",
+          "catalogId": "chair",
+          "position": {
+            "x": 1485,
+            "y": 490
+          },
+          "rotation": 0,
+          "color": "#82947c",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-6",
+          "catalogId": "dresser",
+          "position": {
+            "x": 1950,
+            "y": 480
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-7",
+          "catalogId": "wardrobe",
+          "position": {
+            "x": 2355,
+            "y": 60
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-8",
+          "catalogId": "wardrobe",
+          "position": {
+            "x": 2355,
+            "y": 185
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-9",
+          "catalogId": "wardrobe",
+          "position": {
+            "x": 2180,
+            "y": 40
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 220
+        },
+        {
+          "id": "f-2-10",
+          "catalogId": "bathtub",
+          "position": {
+            "x": 2350,
+            "y": 440
+          },
+          "rotation": 90,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-11",
+          "catalogId": "sink_b",
+          "position": {
+            "x": 2140,
+            "y": 555
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-12",
+          "catalogId": "sink_b",
+          "position": {
+            "x": 2230,
+            "y": 555
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-13",
+          "catalogId": "toilet",
+          "position": {
+            "x": 2350,
+            "y": 550
+          },
+          "rotation": 180,
+          "color": "#eee9df",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-14",
+          "catalogId": "shower",
+          "position": {
+            "x": 2100,
+            "y": 360
+          },
+          "rotation": 0,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-15",
+          "catalogId": "bed_queen",
+          "position": {
+            "x": 2525,
+            "y": 215
+          },
+          "rotation": 90,
+          "color": "#82947c",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-16",
+          "catalogId": "nightstand",
+          "position": {
+            "x": 2455,
+            "y": 85
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-17",
+          "catalogId": "desk",
+          "position": {
+            "x": 2852,
+            "y": 425
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-18",
+          "catalogId": "office_chair",
+          "position": {
+            "x": 2765,
+            "y": 425
+          },
+          "rotation": 270,
+          "color": "#82947c",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-19",
+          "catalogId": "bookshelf",
+          "position": {
+            "x": 2435,
+            "y": 490
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-20",
+          "catalogId": "wardrobe",
+          "position": {
+            "x": 2862,
+            "y": 70
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-21",
+          "catalogId": "wardrobe",
+          "position": {
+            "x": 2862,
+            "y": 195
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-22",
+          "catalogId": "bed_queen",
+          "position": {
+            "x": 3025,
+            "y": 215
+          },
+          "rotation": 90,
+          "color": "#748497",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-23",
+          "catalogId": "nightstand",
+          "position": {
+            "x": 2955,
+            "y": 85
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-24",
+          "catalogId": "desk",
+          "position": {
+            "x": 3352,
+            "y": 425
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-25",
+          "catalogId": "office_chair",
+          "position": {
+            "x": 3265,
+            "y": 425
+          },
+          "rotation": 270,
+          "color": "#748497",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-26",
+          "catalogId": "bookshelf",
+          "position": {
+            "x": 2935,
+            "y": 490
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-27",
+          "catalogId": "wardrobe",
+          "position": {
+            "x": 3362,
+            "y": 70
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-28",
+          "catalogId": "wardrobe",
+          "position": {
+            "x": 3362,
+            "y": 195
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-29",
+          "catalogId": "bed_queen",
+          "position": {
+            "x": 1525,
+            "y": 1215
+          },
+          "rotation": 90,
+          "color": "#a4765e",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-30",
+          "catalogId": "nightstand",
+          "position": {
+            "x": 1455,
+            "y": 1080
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-31",
+          "catalogId": "desk",
+          "position": {
+            "x": 1802,
+            "y": 935
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-32",
+          "catalogId": "office_chair",
+          "position": {
+            "x": 1715,
+            "y": 935
+          },
+          "rotation": 270,
+          "color": "#a4765e",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-33",
+          "catalogId": "bookshelf",
+          "position": {
+            "x": 1435,
+            "y": 940
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-34",
+          "catalogId": "wardrobe",
+          "position": {
+            "x": 1812,
+            "y": 1220
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-35",
+          "catalogId": "wardrobe",
+          "position": {
+            "x": 1812,
+            "y": 1345
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-36",
+          "catalogId": "bed_queen",
+          "position": {
+            "x": 1975,
+            "y": 1215
+          },
+          "rotation": 90,
+          "color": "#a89baa",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-37",
+          "catalogId": "nightstand",
+          "position": {
+            "x": 1905,
+            "y": 1080
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-38",
+          "catalogId": "desk",
+          "position": {
+            "x": 2252,
+            "y": 935
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-39",
+          "catalogId": "office_chair",
+          "position": {
+            "x": 2165,
+            "y": 935
+          },
+          "rotation": 270,
+          "color": "#a89baa",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-40",
+          "catalogId": "bookshelf",
+          "position": {
+            "x": 1885,
+            "y": 940
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-41",
+          "catalogId": "wardrobe",
+          "position": {
+            "x": 2262,
+            "y": 1220
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-42",
+          "catalogId": "wardrobe",
+          "position": {
+            "x": 2262,
+            "y": 1345
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-43",
+          "catalogId": "desk",
+          "position": {
+            "x": 2430,
+            "y": 900
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 175
+        },
+        {
+          "id": "f-2-44",
+          "catalogId": "office_chair",
+          "position": {
+            "x": 2430,
+            "y": 990
+          },
+          "rotation": 0,
+          "color": "#414944",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-45",
+          "catalogId": "desk",
+          "position": {
+            "x": 2770,
+            "y": 900
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 175
+        },
+        {
+          "id": "f-2-46",
+          "catalogId": "office_chair",
+          "position": {
+            "x": 2770,
+            "y": 990
+          },
+          "rotation": 0,
+          "color": "#414944",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-47",
+          "catalogId": "bookshelf",
+          "position": {
+            "x": 2335,
+            "y": 1100
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-48",
+          "catalogId": "chair",
+          "position": {
+            "x": 2450,
+            "y": 1305
+          },
+          "rotation": 90,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-49",
+          "catalogId": "chair",
+          "position": {
+            "x": 2750,
+            "y": 1305
+          },
+          "rotation": 270,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-50",
+          "catalogId": "coffee_table",
+          "position": {
+            "x": 2600,
+            "y": 1305
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 65,
+          "depth": 65
+        },
+        {
+          "id": "f-2-51",
+          "catalogId": "floor_plant",
+          "position": {
+            "x": 2850,
+            "y": 1340
+          },
+          "rotation": 0,
+          "color": "#82947c",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-52",
+          "catalogId": "sink_b",
+          "position": {
+            "x": 3350,
+            "y": 910
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-53",
+          "catalogId": "sink_b",
+          "position": {
+            "x": 3350,
+            "y": 1010
+          },
+          "rotation": 90,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-54",
+          "catalogId": "toilet",
+          "position": {
+            "x": 3160,
+            "y": 1130
+          },
+          "rotation": 0,
+          "color": "#eee9df",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-55",
+          "catalogId": "shower",
+          "position": {
+            "x": 3340,
+            "y": 1140
+          },
+          "rotation": 0,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-56",
+          "catalogId": "washer_dryer",
+          "position": {
+            "x": 3345,
+            "y": 1255
+          },
+          "rotation": 90,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-57",
+          "catalogId": "washer_dryer",
+          "position": {
+            "x": 3345,
+            "y": 1345
+          },
+          "rotation": 90,
+          "color": "#d1c1ac",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        },
+        {
+          "id": "f-2-58",
+          "catalogId": "counter",
+          "position": {
+            "x": 3190,
+            "y": 1355
+          },
+          "rotation": 0,
+          "color": "#aa8056",
+          "scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "width": 120
+        }
+      ],
+      "stairs": [],
+      "columns": [],
+      "guides": [],
+      "measurements": [],
+      "annotations": [],
+      "textAnnotations": [],
+      "groups": []
+    }
+  ]
+}
